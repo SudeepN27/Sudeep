@@ -1,0 +1,11 @@
+echo "Hello all"
+read -p "enter the username" user
+read -p "enter the password" pass
+
+if [[ $user == admin && $pass == pass ]];
+then
+echo" login completed"
+else
+echo "incomplete"
+fi
+
