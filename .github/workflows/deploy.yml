@@ -1,0 +1,19 @@
+name = devops-pipeline
+
+on:
+  push:
+      branches: [ "main" ]
+
+jobs:
+    build:
+         runs-on: ubuntu-latest
+
+steps:
+     - uses: actions/checkout@v3
+     - name: setup docker build 
+     - uses: docker/setup/buildx-actions@v3
+
+name: build backend
+   run: docker build -t backend ./backend
+name: build backend
+   run: docker build -t frontend ./frontend

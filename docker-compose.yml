@@ -1,0 +1,5 @@
+services:
+  frontend:
+    build: ./django-devops/frontend
+    ports:
+      - "8080:80"
